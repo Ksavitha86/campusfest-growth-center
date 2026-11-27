@@ -1,0 +1,14 @@
+{
+  "name": "campusfest-growth-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CampusFest 2026 (Hyderabad) Growth Center: analytics, campaign management and an embedded AI copilot. Challenge A: Attendee Growth.",
+  "scripts": {
+    "build": "node tools/build.js",
+    "serve": "node server.js",
+    "test": "node tools/test_engine.js",
+    "test:e2e": "node tools/flow.js && node tools/flow2.js",
+    "slides": "node slides/build.js && node slides/render.js"
+  },
+  "devDependencies": { "playwright": "*" }
+}
